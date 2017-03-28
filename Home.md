@@ -1,4 +1,3 @@
-# JAMS — Lite
-#### Just Another Music Studio
+# JAMS — Lite version
 
 Go to Expression of requirements
