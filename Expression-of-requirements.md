@@ -54,4 +54,4 @@ Les contraintes sont d’ordre technique, lors d’une _session live_ les commun
 
 ## Acteurs
 
-![Actors]( jams-lite/docs/Actors.png )
+![Actors](https://github.com/lighting-perspectives/jams-lite/blob/master/docs/Actors.png)
