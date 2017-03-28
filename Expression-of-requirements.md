@@ -55,3 +55,10 @@ Les contraintes sont d’ordre technique, lors d’une _session live_ les commun
 ## Acteurs
 
 ![Actors](https://github.com/lighting-perspectives/jams-lite/blob/master/docs/Actors.png)
+
+| Acteur | Rôle |
+| ------ | ---- |
+| GenericUser | Représente un internaute anonyme. Il peut effectuer des recherches parmi les _sessions_ déclarées publiques. |
+| User | Représente un utilisateur anonyme désireux de s’enregistrer dans l’application JAMS. |
+| Jammer | Représente un utilisateur connecté à l’application JAMS. |
+| Admin | Représente un administrateur de l’application JAMS. |
