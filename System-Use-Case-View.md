@@ -1,4 +1,4 @@
-![System Use Case View](https://github.com/lighting-perspectives/jams-lite/blob/master/docs/System%20Use%20Case%20View.png)
+![System Use Case View](https://github.com/lighting-perspectives/jams-lite/blob/gh-pages/docs/System%20Use%20Case%20View.png)
 
 
 ***
