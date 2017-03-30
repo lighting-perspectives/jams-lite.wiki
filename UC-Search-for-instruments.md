@@ -7,7 +7,7 @@
 | Préconditions | L’acteur doit être connecté (voir UC « Se connecter »). |
 | Postconditions | L’acteur a trouvé l’instrument précis qu’il cherchait. |
 
-Scénario nominal
+**Scénario nominal**
 1.	L’acteur lance une recherche à partir d’ensemble de critères : titre, type …
 2.	Le système affiche une page de résultat. 
 3.	L’acteur sélectionne un instrument.
