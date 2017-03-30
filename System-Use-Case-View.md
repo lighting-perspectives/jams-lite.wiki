@@ -8,9 +8,9 @@
 | [Create an account](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Create-an-account) |
 | [Sign in](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Sign-In) |
 | [Search for sessions](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Search-for-sessions) |
-| [Manage sessions]() |
+| [Manage sessions](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Search-for-sessions) |
 | [Search for instruments](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Search-for-instruments) |
-| [Submit an instrument]() |
+| Submit an instrument |
 | [Create an instrument](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Create-an-instrument) |
 | [Update an instrument](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Update-an-instrument) |
 | [Validate an instrument](https://github.com/lighting-perspectives/jams-lite/wiki/UC-Validate-an-instrument) |
