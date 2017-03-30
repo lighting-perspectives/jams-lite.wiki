@@ -1,0 +1,1 @@
+![System USe Case View](https://github.com/lighting-perspectives/jams-lite/blob/master/docs/System%20Use%20Case%20View.png)
